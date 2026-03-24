@@ -1,21 +1,8 @@
-[Introdução](#Introdução)
-xxx
+# [Introdução](#Introdução)
 
+***
 
-x
-x
+Repositório do projeto e plataforma colaborativa em reporte de descarte irregular de lixo e recicláveis. O Projeto abrange 2 etapas de desenvolvimento:
 
-x
-
-x
-
-x
-
-x
-
-
-
-# Introdução 
-
-[text](url)
-Repositório do projeto Acadêmico "Ecomap", Aplicação de denúncias irregulares de lixo na cidade de Manaus
+* **`Documentação técnica do projeto`** Definição e alinhamento do escopo do projeto por escrito em um documento
+* **`Desenvolvimento do MVP do projeto`** Implementação de um aplicativo mobile onde será possível  
